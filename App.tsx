@@ -1,14 +1,16 @@
-import { View, Text, Button, Alert } from "react-native";
+import { View, Text, Button, Alert } from 'react-native';
 
-export default function App(){
+export default function App() {
   return (
     <View>
-      <Text>Presiona el botón para recibir un saludo</Text>
-      
-      <Button
-        title="SALUDAR"
-        onPress={()=> Alert.alert('¡Hola!', 'Bienvenido a Mi Aplicación, AMIGO')}
-      />
+      <Text>ALVAAPP</Text>
+      <Text>Menú principal</Text>
+      <Button title="Soy Alvarado, y estos son mis cursos"
+        onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')} />
+      <Button title="Tareas buenas"
+        onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')} />
+      <Button title="Perfil vamos"
+        onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')} />
     </View>
   );
 }
