@@ -2,9 +2,13 @@ import { View, Text } from "react-native";
 
 export default function App(){
   return (
+    <View>
       <View>
-        <Text>Bienvenidos a mi app</Text>
-        <Text>Estoy aprendiendo React Native</Text> 
+        <Text>MI PERFIL</Text>
+        <Text>Nombre: Juan Alvarado</Text> 
+        <Text>Curso: 2do° BGU E2</Text> 
+        <Text>Especialidad: Desarrollo de Software</Text> 
       </View>
+    </View>
   )
 }
